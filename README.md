@@ -84,4 +84,5 @@ A curated list of research papers, tools and other resources related to motion p
 
 - [iGibson](https://github.com/StanfordVL/iGibson): Indoor simulation environment
 - [AGX Dynamics]( https://www.algoryx.se/products/agx-dynamics/): commercial dynamic simulator
+- [BotsTest AI Lab](https://ai.botstest.com/): Free browser-based 3D robotics simulator with 74 official MuJoCo Menagerie robots, 35 3D scenes, 41 tiered tasks, and closed-loop PID/LQR/MPC/ADRC controllers
 
